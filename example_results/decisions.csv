@@ -1,0 +1,10 @@
+﻿farmer_excel_row,farmer_product,match_status,decision,item_code,reviewer,reason
+2,"Cauliflower, 1 pc",unmatched,unmatched,,,No candidate cleared the name cutoff.
+3,Palak,review_candidate,applied,22004,,
+4,Yellow Capsicum,review_candidate,applied,22014,,
+5,Lettuce Green,unmatched,unmatched,,,No candidate cleared the name cutoff.
+6,Mint Leaves,unmatched,unmatched,,,No candidate cleared the name cutoff.
+7,Raw Banana,review_candidate,applied,22020,,
+8,Papaya,check_pack,check_pack,,,No visible candidate has a compatible pack.
+9,Beetroot Ooty,unmatched,unmatched,,,No candidate cleared the name cutoff.
+10,Rose Apple,check_pack,check_pack,,,No visible candidate has a compatible pack.

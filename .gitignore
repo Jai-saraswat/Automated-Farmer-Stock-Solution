@@ -1,0 +1,34 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and editor settings
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Excel lock files and temporary alias writes
+~$*
+/data/product_aliases.json.tmp
+
+# Local runtime state, including the live workbook and rollback history
+/runs/
+/Product Catalogue.xlsx
+
+# Commit the supplied workbooks and reviewed aliases under data/.
+# Share one reviewed workbook and its reports under example_results/.

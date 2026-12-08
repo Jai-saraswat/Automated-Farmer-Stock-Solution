@@ -1,0 +1,4 @@
+﻿farmer_excel_row,farmer_product,farmer_pack_size,farmer_unit,status,rank,item_code,catalogue_product,catalogue_variant,catalogue_pack_size,catalogue_unit,name_score,matched_name_key,pack_status
+8,Papaya,1000.0,g,check_pack,1.0,22016,Papaya,950 - 1050 gm,1.0,piece,100.0,papaya,different
+10,Rose Apple,250.00,g,check_pack,1.0,22000,Rose Apple/Panneer - Natural,आधा किलो,500.0,g,100.0,rose apple,different
+10,Rose Apple,250.00,g,check_pack,2.0,22001,Rose Apple/Panneer - Natural,एक किलो,1000.0,g,100.0,rose apple,different

@@ -1,0 +1,16 @@
+{
+  "pending": {},
+  "approved": {
+    "raw banana": {
+      "status": "approved",
+      "observed_name": "Raw Banana",
+      "alias": "raw banana",
+      "canonical_name": "raw banana for curry",
+      "delivery_ref": "00a7616fd30db8c7240fb41aa20d990511949f6ce1730878cb5e53ae349e1b87:row 7",
+      "item_code": "22020",
+      "proposed_at": "2026-12-07T18:38:06.685298+00:00",
+      "reviewer": "Jai",
+      "approved_at": "2026-12-07T18:38:06.687813+00:00"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+﻿farmer_excel_row,item_code,approval,name_score,matched_name_key,delivered,pack_size,unit,stock_increment,old_price,price,old_mrp_price,mrp_price,old_stock,stock
+3,22004,automatic,100.0,spinach,45.0,1.0,bundle,45,29.0,29,30.0,30,990,1035
+4,22014,automatic,100.0,yellow capsicum,2000.0,250.00,g,8,69.0,55,70.0,55,0,8
+7,22020,automatic,100.0,raw banana for curry,4.0,1.0,piece,4,25.0,21,25.0,25,1,5
